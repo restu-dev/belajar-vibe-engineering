@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Todo List</h1>
+    <p class="subtitle">Catat tugasmu, tandai selesai, lalu hapus jika sudah tidak perlu.</p>
+
+    <!-- Form untuk menambah tugas baru -->
+    <form id="todo-form" class="todo-form" autocomplete="off">
+      <label class="sr-only" for="todo-input">Tulis tugas baru</label>
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="Tulis tugas baru..."
+        maxlength="200"
+        required
+      >
+      <button type="submit">Tambah</button>
+    </form>
+
+    <!-- Penghitung jumlah tugas -->
+    <p id="todo-counter" class="todo-counter" aria-live="polite"></p>
+
+    <!-- Daftar tugas akan diisi oleh JavaScript -->
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <!-- Pesan saat daftar masih kosong -->
+    <p id="empty-state" class="empty-state">Belum ada tugas. Tambahkan tugas pertamamu!</p>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

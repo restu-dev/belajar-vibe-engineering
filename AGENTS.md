@@ -1,9 +1,17 @@
 # AGENTS.md
 
 ## Repository state
-- Workspace is currently empty (no source files, manifests, CI, or existing instruction files found as of 2026-11-30).
-- Not a git repository.
+- Simple static todo-list app: `index.html`, `style.css`, and `script.js`.
+- Vanilla HTML/CSS/JavaScript; no framework, dependencies, or build tool.
+- Git repository with an `origin` remote; do not commit or push unless explicitly asked.
+
+## Run and test
+- Open `index.html` directly in a browser, or run `xdg-open index.html`.
+- Optional local server: `python3 -m http.server 8000`, then open `http://localhost:8000`.
+- Data is stored in `localStorage` under the key `todos`.
+- No automated tests, lint, or typecheck commands exist.
 
 ## Guidance for agents
-- Do not assume language, framework, or tooling; inspect newly added files before running commands.
-- If the repo gains build/test/lint config, update this file with verified, repo-specific commands and constraints.
+- Keep the app dependency-free and build-free.
+- Use `textContent` (not `innerHTML`) when inserting user-entered task text.
+- If tooling is added later, update this file with verified commands.
